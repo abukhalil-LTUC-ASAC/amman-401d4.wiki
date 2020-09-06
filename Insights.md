@@ -13,8 +13,11 @@ Node package manager does as it is named, by managing packages, their dependenci
 ### Provide code snippets showing 3 different ways to [export a function from a node module.](https://www.tutorialsteacher.com/nodejs/nodejs-module-exports)
 These would be done using:
 1 - `module.exports = 'Hello world';` then `var msg = require('module');` *the whole file as literal with msg*.
+
 2 - `exports.SimpleMessage = 'Hello world';` then `var msg = require('./module.js');` *the object file with msg.SimpleMessage*.
+
 3 - `msg.log('Hello World');` with the following export allows to directly expose a function and operate on it.
+
 ```
 module.exports.log = function (msg) { 
     console.log(msg);
