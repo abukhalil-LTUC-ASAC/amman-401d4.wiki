@@ -19,7 +19,7 @@ These would be done using:
 module.exports.log = function (msg) { 
     console.log(msg);
 };
-``
+```
 
 ## Documentation and Vocabs
 Feels like highschool again, but I am sure its beneficial to search and know them rather than skimming the terms.
