@@ -3,7 +3,7 @@ MongoDB has proven that it is possible to have NoSQL that is also beautiful and 
 
 Data models usually help visualize relationships between sets of data that would otherwise be a mess of numbers, planning it beforehand makes project execution more straightforward without much changing to the original unless new features demanded it. NoSQL however looks messy because it is not meant to be used the same way, not for me at least at this level. Raw data could be simply entered into NoSQL as entries and timestamps and other use monitoring data and such makes it much simpler and straightforward task. Thus all big data uses the format instead of relational [for these various reasons.](https://www.mongodb.com/nosql-explained/nosql-vs-sql)
 
-create, read, update, and delete (CRUD) are of a major task of every app out there, and makes it distinct of static web pages by the amount of operations it need for different users. There is no way to provide personalized content without saving them somewhere!
+CRUD aka create, read, update, and delete, constitute bulk of the tasks of every app out there, and makes it distinct of static web pages by the amount of operations it need for different users. There is no way to provide personalized content without saving them somewhere!
 
 Past project involved simple objects that are related and saved into DB in SQL and NoSQL format. Both had users, product, location or other types of related input, the actual difference between NoSQL and SQL is yet to be observed.
 
