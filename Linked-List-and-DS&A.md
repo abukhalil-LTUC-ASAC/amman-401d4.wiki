@@ -8,7 +8,7 @@ When I say object, its the common way to represent linked lists. A property of v
 ## WHY DSA AT ALL
 It comes of importance, when you would think of ways to organize data in a meaningful way, not necessarily in a neat way though! Depending on your domain you might have crossed into one such as graphs in math, data sets such as graphs of a function attempt to connect data meaningfully, and through [graph theory](https://en.wikipedia.org/wiki/Graph_theory) these utilize the same concept of nodes and pointers or connections.
 
-Other computer applications consider computer networks, you cannot say give me the position 5 in network and expect an answer, you could however mention position 5 from a node, and thus link you to possible solutions that are 5 nodes away.
+Other computer applications consider computer networks, you cannot say give me the position 5 in network and expect an answer, you could however mention position 5 from your computer (only node entry), and thus link you to possible solutions that are 5 nodes away.
 
 Linked lists are considered a much simpler variant and is very useful in many other applications that involve linear data structures, where there might be a beginning and an end as a single linked list, a beginning with a pointer to the next and previous called doubly linked list, a beginning and no end in a circular linked list.
 
