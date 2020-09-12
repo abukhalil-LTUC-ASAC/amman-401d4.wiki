@@ -1,5 +1,5 @@
 # REST your web problems away with this one trick
-Follow the guidelines, mostly the ones concerning Representational State Transfer architecture which are:
+By following the guidelines, mostly the ones concerning REpresentational State Transfer architecture really, which are:
 
 1- **Client–server** as in separating how data is processed into two semi-independent components.
 
