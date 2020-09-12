@@ -9,13 +9,13 @@ Follow the guidelines, mostly the ones concerning Representational State Transfe
 
 4- **Uniform interface** is a software engineering principle that contains some constraint about how a UI is made, these are:
 
-     - Identification of resources or the ease to do so.
+- Identification of resources or the ease to do so.
 
-     - [Manipulation of resources through representation](https://www.oreilly.com/library/view/building-restful-web/9781787127746/12128f4f-9297-467b-b0c0-bd764c497073.xhtml)
+- [Manipulation of resources through representation](https://www.oreilly.com/library/view/building-restful-web/9781787127746/12128f4f-9297-467b-b0c0-bd764c497073.xhtml)
 
-     - Self-descriptive messages, should be self descriptive enough.
+- Self-descriptive messages, should be self descriptive enough.
 
-     - [Hypermedia as the engine of application state](https://en.wikipedia.org/wiki/HATEOAS)
+- [Hypermedia as the engine of application state](https://en.wikipedia.org/wiki/HATEOAS)
 
 5- **Layered system** allows for a contained show and use of information and methods such as each layer won't be able to see or use beyond what it contains.
 
