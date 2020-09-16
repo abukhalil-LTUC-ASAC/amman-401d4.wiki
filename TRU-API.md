@@ -1,4 +1,4 @@
-# Being that is what you desire, a proper data endpoint!
+# A proper data endpoint!
 Is a bunch of practices that would make API calls predictable and as easy as slicing butter. Calling the specific url route to get what you need to move on. 
 
 ## URL routing and Data
