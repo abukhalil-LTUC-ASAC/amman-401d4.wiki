@@ -5,7 +5,7 @@ Is a bunch of practices that would make API calls predictable and as easy as sli
 
 What could be offered in a route, is your custom route that is prefixed before the actual route. Mostly for clarification purposes such as with `/api/v1/` which shows that everything in the URL is about the API, if your website includes other pages and routes for anything other than the API.
 
-Some problematic routes could happen when you'd specify params within a route `/:id`, then want to extend that same route `/new` for other purposes, the catch it to require a middleware with `express.Route()` and then call `/new` before `/:id` as shown in this [question](https://stackoverflow.com/questions/31493190/express-parameterized-route-conflict).
+Some problematic routes could happen when you'd specify params within a route `/:id`, then want to extend that same route `/new` for other purposes, the catch is to require a middleware with `express.Route()` and then call `/new` before `/:id` as shown in this [question](https://stackoverflow.com/questions/31493190/express-parameterized-route-conflict).
 
 URL path using `/:id` or any other name `/:name` has no effect on the value expected but rather the variable needs to match `data.params.[insertVar]`. A more descriptive methods for express using route params is found in [this.link](https://expressjs.com/en/4x/api.html#router.param).
 
