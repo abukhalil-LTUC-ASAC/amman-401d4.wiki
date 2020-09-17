@@ -1,7 +1,7 @@
 # Linked Lists, then what? 
 You must be familiar right now of what the list offers, a way to think about the structure that is quite different from arrays and objects, in an orderly manner.
 
-## [Two different ways to represent linked lists is shown](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/stacks_and_queues.html
+## [Two different ways to represent linked lists is shown](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/stacks_and_queues.html)
 
 There are two famous ways irl linear data structures are represented, a **Stack**, and a **Queue**. These two mostly differ in the way they would insert and remove data. 
 
