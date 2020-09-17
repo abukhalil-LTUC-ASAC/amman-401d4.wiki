@@ -8,5 +8,5 @@ There are two famous ways irl linear data structures are represented, a **Stack*
 ### Stacks
 Has the way of FILO (First in Last out) and LIFO (Last in First Out) where data is imagined as in a vertical order, and manipulation only happens on the very top of the data, think of browser callstack.
 
-### Queu 
+### Queue
 Has the way of FIFO (First in First out) and LILO (Last in Last out) where data is imagined as data pushed into a horizontal tunnel, and manipulation only happens at the both ends of that tunnel (One for insert, one for removal), think of CPU's.
