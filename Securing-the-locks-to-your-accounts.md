@@ -26,5 +26,7 @@ JWT Object is defined as:
 - `Payload` has claims and content, claims define the user who is sending the request on some restrictions depending if its registered or public, or non restricted private claims.
 - `Signature` an HMAC SHA256 algorithm would involve using the header and payload to produce a value for verification purposes. Something similar to checksum that makes sure of file integrity on the receiving side.
 
+The rest could be further explained on how and why JWT is being used, which is quite a complicated topic for the moment. However take a look into the following link to know how to apply proper authentication.
+
 ### [Developer Guidelines/Cheatsheet to Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
 
