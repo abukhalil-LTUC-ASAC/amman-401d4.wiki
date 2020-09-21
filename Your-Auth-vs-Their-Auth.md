@@ -4,11 +4,11 @@ Stress free authentication! Both for you and the user, what you will save in ter
 ## OAuth Flow, Literally.
 - Register your application to get a client_id and client_secret.
 - Ask the client if they want to sign in via a third party.
-- Make a request to a third-party API endpoint.
-- Redirect to a third party authentication endpoint.
-- Receive authorization code (this allows you to request authorization to certain data specified in the code).
-- Make a request to the access token endpoint.
-- Receive access token (this token is what you would convert into useable data objects).
+- Make a request to a third-party API endpoint. _(a gateway url that initiates the check of passed parameters)_
+- Redirect to a third party authentication endpoint. _(a redirect url that checks your passed parameters for any match and continues therefrom)_
+- Receive authorization code. _(this allows you to request authorization to certain data specified in the code)_
+- Make a request to the access token endpoint. _(as asking to use data from a predefined URL, only accessible with authorization code)_
+- Receive access token. _(this token is what you would convert into useable data objects)_
 
 ## Your Auth Flow.
 - Build a database and schema for user storage.
