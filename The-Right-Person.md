@@ -1,5 +1,5 @@
 # Inter-user authentication
-If you wondered how hierarchies of ~~power~~ authorizations happen, here it is! Basic authentication validated all users according to DB comparison and OAuth, however this won't help restrict access while browsing. Applying bearer authentications with header tokens is one way to make sure each route has bearer authentication middleware and sort tokens by access rights.
+If you wondered how hierarchies of ~~power~~ authorizations come to be, here it is! Basic authentication validated all users according to DB comparison and OAuth, however this won't help restrict access while browsing. Applying bearer authentications with header tokens is one way to make sure each route has bearer authentication middleware and sort tokens by access rights.
 
 There are up to date methods to store secrets if you ever wondered how to properly do it, check out the updates regularly, but for 2020 [this should suffice](https://blog.gitguardian.com/secrets-api-management/).
 
