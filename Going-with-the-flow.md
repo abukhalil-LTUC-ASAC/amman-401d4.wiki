@@ -1,6 +1,7 @@
 # Or making flow your way
 
-Event driven programming is just like that, define a flow to be in, and build a boat that will sail through it! Which you might have guessed, it mostly revolves around how what users can interact with, a very basic UI/UX course could do wonders in terms of doing in depth into the know how's. The programming side uses two main functionalities which you might have used heavily without thinking about it:
+Event driven programming is just like that, define a flow to be in, and build a boat that will sail through it! 
+Which you might have guessed, it mostly revolves around how what users can interact with, and a very basic UI/UX course could do wonders in terms of doing in depth into the know how's. The programming side uses two main functionalities which you might have used heavily without thinking about it:
 
 - One is a callback that is triggered with every fired event.
 - The other is a main loop that maintains the listener to events through the different means and actions.
