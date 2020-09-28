@@ -7,7 +7,7 @@ A 2 time confirmation if its a sending data only, where the sender would send a 
 ## The hidden rules of handshakes
 Unless you tend to read lots of documentations, it does seem that having a connection is simply not enough for data to be exchanged and understood perfectly. 
 
-This is where an abstract understanding of internet networks and interactions is used, called OSI models helps understand how dataflow is standardized into independent layer stacks, each layer is responsible of communicating data above and below. This is not exactly how it works, but as many abstract models it is as close as reality as it usefully can.
+This is where an abstract understanding of internet networks and interactions is used, called **OSI models** helps understand how dataflow is standardized into independent layer stacks, each layer is responsible of communicating data above and below. This is not exactly how it works, but as many abstract models it is as close as reality as it usefully can.
 
 A top down layer detail from the receiver end to binary 0/1 switching data happens as such:
 ### - The Application Layer
