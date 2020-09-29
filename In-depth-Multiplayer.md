@@ -1,9 +1,9 @@
 # Actually just more about socket.io
-##[What does it mean that web sockets are bidirectional? Why is this useful?](https://stackoverflow.com/questions/12366651/how-the-websocket-bi-directional-concept-work)
+## [What does it mean that web sockets are bidirectional? Why is this useful?](https://stackoverflow.com/questions/12366651/how-the-websocket-bi-directional-concept-work)
 
 Simple because old stacks used to track and broadcast changes through traditional search and track with timestamps and database changes, what websockets offer are magical TCP super fast way of doing bi-directional communication where both client and server could speak to each other at the same time.
 
-##[Why still use HTTP](https://stackoverflow.com/questions/37836130/socket-io-why-does-it-need-an-http-server)
+## [Why still use HTTP](https://stackoverflow.com/questions/37836130/socket-io-why-does-it-need-an-http-server)
 
 Despite that, http service is still needed not exactly as a fallback for servers who cannot use it due to hardware or software limitations, but because socket.io library is extensive and tries to support other form of data transfer such as JSONP, and sometimes these services are exclusive to websockets which is simply an overkill to have websocket work that instead.
 
