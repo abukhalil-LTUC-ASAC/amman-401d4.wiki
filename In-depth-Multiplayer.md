@@ -36,6 +36,6 @@ and on the client side:
   var socket = io();
 </script>
 ```
-And now everytime a refresh happens, user connected is displayed on console.
+And now every time a refresh happens, user connected is displayed on console.
 
 
