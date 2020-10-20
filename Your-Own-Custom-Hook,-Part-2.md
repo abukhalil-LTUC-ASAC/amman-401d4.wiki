@@ -17,7 +17,9 @@ Our first hook was about fetching data, this hook would use incoming stream from
 Do you have dreams/nightmare's of data traversal in a react tree? Hopefully, you do. Because data passing down and up through props and callbacks are not joke to be taken lightly. Context though, allows for data to be globally available instead.
 
 Lets get started with The solution to all of the miseries:
+
 1- start with a declaration `const ThemeContext = React.createContext('light');`
+
 2- render the child tree wrapped with the theme.
 ```
  return (
