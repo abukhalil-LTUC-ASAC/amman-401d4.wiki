@@ -19,9 +19,13 @@ Putting X and Y together allowed for non linearity, where not only X is bigger t
 The general method would involve any shape and finite number of vertices, x and y has there uses in the 3d world, but to map objects and their behavior in discrete values it is necessary to provide this general method instead. So here are the common shapes:
 - Directed vs Undirected graphs: they are simply defined by if the edge has a defined direction or not, showing which is _**from**_ and which is _**to**_.
 - Complete vs Connected vs Disconnected: 
+
     1 - A complete graph is when all vertices are connected with an edge to all vertices, very messy.
+
     2 - Connected is when all vertices connect at least once to other vertices.
+
     3 - Disconnected is when some vertices or even just one has no edge connecting them at all.
+
 - Acyclic vs Cyclic: which tells you if vertices have connections that lead back to them or not.
 
 ## Dealing with DSA Graphs
