@@ -2,7 +2,7 @@
 Not exactly, this is the theory behind math! Not much at depth but just enough to understand what is happening here.
 
 ## The A to Z
-You must be familiar with linearity and linear patterns right? How everything is lined neatly and are consecutive such as arrays and linked lists. Graphs are not as neat, and were not meant to. How on earth would you be able to map anything earth, otherwise?
+You must be familiar with linearity and linear patterns right? How everything is lined neatly and are consecutive such as arrays and linked lists. Graphs are not as neat, and were not meant to. How on earth would you be able to map anything on earth, otherwise?
 
 To get behind the complexity, the basics must be comprehended:
 - Vertex: the general, fancier type of node that is also a node, it is defined by adjacent nodes or none at all.
