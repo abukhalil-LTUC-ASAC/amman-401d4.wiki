@@ -1,5 +1,5 @@
 # Reduction of context management
-Redux is is that, similar to context, but on an even higher pedestal. The solution to having many context on different levels, and even on different front end technologies. 
+Redux is just that, similar to context, but on an even higher pedestal. The solution to having many context on different levels, and even on different front end technologies. 
 Now it being a bit more general solution does complicate the setup process, but otherwise the whole solution is truly at oneness of an object.
 
 ## The Conversion and explanation
