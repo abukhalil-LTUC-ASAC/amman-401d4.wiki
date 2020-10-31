@@ -1,5 +1,5 @@
 # Going ~~Mobile~~ Native
-Good thing you already know mobile (android/ios) development first hand! You don't? Well.. too bad. [`this.guide`](https://reactnative.dev/docs/tutorial/) would definitely help you get started.
+Good thing you already know mobile (android/ios) development first hand! You don't? Well.. too bad. [`this.guide`](https://reactnative.dev/docs/tutorial/) could definitely help you get started.
 
 ## Alright, lets get started
 First off, lets count the differences.
