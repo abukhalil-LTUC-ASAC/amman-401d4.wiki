@@ -6,7 +6,7 @@ For most app purchases, you will get a flat 70% of the revenue [with some caveat
 - OTA: Over-The-Air is a method where apps are directly installed into devices, which is what is possible with react native bundles, just like the web the update is instantaneous, assuming users want that update.
 - Store: Both Google and Apple have some sorts of reviewing process to make sure all code is up to standards in terms of security first, then safety second. This makes it take a while longer and might interfere with timing updates such as certain events if not planned carefully.
 
-Lets go through the **When **quickly:
+Lets go through the **When** quickly:
 - OTA: Most changes relates to quick patches and bug fixes, as any major change could trigger app withdrawal/trouble with Google and Apple since they have strict policy of reviewing before publishing any big changes. Most changes happen within the `/src` directory are OK.
 - Store: Any changes that are major, or touching the native components should be sent through the store anyway. Including updating react-native and applying third party bundles to the project, just to be safe and sure.
 
